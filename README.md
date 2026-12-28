@@ -1,4 +1,4 @@
-![My GitHub Pet](https://githubusercontent.comacey-codes/github-pet/refs/heads/main/pet.svg)
+![My GitHub Pet](https://raw.githubusercontent.com/acey-codes/github-pet/refs/heads/main/pet.svg)
 
 
 ## Hi there 👋
